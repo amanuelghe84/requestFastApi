@@ -1,0 +1,21 @@
+[project]
+name = "requestfastapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beanie>=2.0.0",
+    "fastapi>=0.117.1",
+    "fastapi-cli>=0.0.13",
+    "motor>=3.7.1",
+    "mypy>=1.18.2",
+    "pydantic>=2.11.9",
+    "pydantic-settings>=2.11.0",
+    "pyjwt>=2.10.1",
+    "pytest>=8.4.2",
+    "pyyaml>=6.0.2",
+    "ruff>=0.13.1",
+    "scalar-fastapi>=1.4.2",
+    "uvicorn>=0.37.0",
+]
